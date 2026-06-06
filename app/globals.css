@@ -1,0 +1,112 @@
+﻿@import url("https://fonts.cdnfonts.com/css/metropolis");
+@import "tailwindcss";
+
+:root {
+  --surface: #f9f9fc;
+  --surface-low: #f3f3f6;
+  --surface-card: #ffffff;
+  --primary: #00263f;
+  --primary-container: #0b3c5d;
+  --secondary-container: #fcaa46;
+  --on-surface: #1a1c1e;
+  --on-surface-variant: #42474e;
+  --outline: #c2c7ce;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Metropolis", "Poppins", "Segoe UI", sans-serif;
+  margin: 0;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.blueprint-pattern {
+  background-image: radial-gradient(circle at 1px 1px, rgba(127, 167, 205, 0.22) 1px, transparent 0);
+  background-size: 32px 32px;
+}
+
+.soft-card {
+  border: 1px solid rgba(194, 199, 206, 0.4);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+}
+
+.fx-hover-lift {
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+}
+
+.fx-hover-lift:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 42px rgba(0, 0, 0, 0.12);
+  border-color: rgba(11, 60, 93, 0.32);
+}
+
+.fx-hover-lift img {
+  transition: transform 0.55s ease;
+}
+
+.fx-hover-lift:hover img {
+  transform: scale(1.05);
+}
+
+.fx-btn {
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    background-color 0.25s ease,
+    color 0.25s ease;
+}
+
+.fx-btn:hover {
+  transform: translateY(-2px);
+}
+
+@keyframes fadeUpIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fx-fade-up {
+  opacity: 0;
+  animation: fadeUpIn 0.75s ease forwards;
+}
+
+.fx-delay-1 {
+  animation-delay: 0.08s;
+}
+
+.fx-delay-2 {
+  animation-delay: 0.16s;
+}
+
+.fx-delay-3 {
+  animation-delay: 0.24s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fx-hover-lift,
+  .fx-hover-lift img,
+  .fx-btn,
+  .fx-fade-up {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+  }
+}
+
