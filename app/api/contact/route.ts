@@ -2,8 +2,13 @@ import { z } from "zod";
 import { NextRequest, NextResponse } from "next/server";
 import { Resend } from "resend";
 
-// Initialize Resend with API key
-const resend = new Resend(process.env.RESEND_API_KEY);
+function getResend(): Resend {
+  const apiKey = process.env.RESEND_API_KEY;
+  if (!apiKey) {
+    throw new Error("Missing RESEND_API_KEY environment variable");
+  }
+  return new Resend(apiKey);
+}
 
 // Validation schema
 const contactSchema = z.object({
@@ -61,7 +66,7 @@ export async function POST(request: NextRequest) {
     const validatedData = contactSchema.parse(body);
 
     // Send email via Resend
-    const emailResponse = await resend.emails.send({
+    const emailResponse = await getResend().emails.send({
       from: `${validatedData.name} <onboarding@resend.dev>`,
       to: "info.brisksestimation@gmail.com",
       replyTo: validatedData.email,
