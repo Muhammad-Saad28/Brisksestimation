@@ -1,4 +1,17 @@
-# Brisks Estimation — Professional Construction Estimating Services
+<div align="center">
+  <img src="./public/logo.png" alt="Brisks Estimation" width="180" />
+  <h1 align="center">Brisks Estimation</h1>
+  <p align="center">
+    Professional Construction Estimating Services
+    <br />
+    <a href="https://brisksestimation.com"><strong>brisksestimation.com »</strong></a>
+  </p>
+
+  [![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=next.js)](https://nextjs.org)
+  [![React](https://img.shields.io/badge/React-19-61DAFB?logo=react)](https://react.dev)
+  [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript)](https://www.typescriptlang.org)
+  [![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-4-06B6D4?logo=tailwindcss)](https://tailwindcss.com)
+</div>
 
 A high-performance corporate website for Brisks Estimation, built with **Next.js 16**, **React 19**, **TypeScript**, and **Tailwind CSS v4**. Provides construction estimating services, sample estimate downloads, and a contact form with email integration.
 
