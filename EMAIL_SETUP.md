@@ -1,4 +1,4 @@
-﻿# BrisksEstimating Website - Setup Guide
+﻿# Brisks Estimation - Setup Guide
 
 ## Email Configuration (Resend)
 
@@ -25,7 +25,7 @@ RESEND_API_KEY=re_abc123xyz...
 - For testing: Default `onboarding@resend.dev` works (up to 100/day)
 
 ### Step 4: Update Recipient Email (Optional)
-Current: `info.brisksestimation@gmail.com`
+Current: `info@brisksestimation.com`
 
 To change, edit `app/api/contact/route.ts`:
 ```typescript

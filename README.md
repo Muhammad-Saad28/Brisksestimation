@@ -1,6 +1,6 @@
-# BrisksEstimating LLC — Professional Construction Estimating Services
+# Brisks Estimation — Professional Construction Estimating Services
 
-A high-performance corporate website for BrisksEstimating LLC, built with **Next.js 16**, **React 19**, **TypeScript**, and **Tailwind CSS v4**. Provides construction estimating services, sample estimate downloads, and a contact form with email integration.
+A high-performance corporate website for Brisks Estimation, built with **Next.js 16**, **React 19**, **TypeScript**, and **Tailwind CSS v4**. Provides construction estimating services, sample estimate downloads, and a contact form with email integration.
 
 ---
 
@@ -116,7 +116,7 @@ A `netlify.toml` and `DEPLOYMENT.md` are included for convenience.
 - **Endpoint:** `POST /api/contact`
 - **Validation:** Zod (name 2+, valid email, subject 3+, message 10+)
 - **Rate limit:** 5 requests/hour per IP
-- **Delivery:** Resend → `info.brisksestimation@gmail.com`
+- **Delivery:** Resend → `info@brisksestimation.com`
 
 ---
 
@@ -140,4 +140,4 @@ A `netlify.toml` and `DEPLOYMENT.md` are included for convenience.
 
 ## License
 
-Private — BrisksEstimating LLC
+Private — Brisks Estimation

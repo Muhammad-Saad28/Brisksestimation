@@ -1,6 +1,15 @@
-﻿import Link from "next/link";
+﻿import type { Metadata } from "next";
+import Link from "next/link";
 import Image from "next/image";
 import { ArrowDownToLine, ArrowRight } from "lucide-react";
+
+export const metadata: Metadata = {
+  title: "Sample Projects | Estimating Portfolio",
+  description:
+    "Download sample construction estimates and takeoffs. See the level of detail, organization, and formatting you can expect from Brisks Estimation.",
+  alternates: { canonical: "https://brisksestimation.com/projects" },
+  openGraph: { title: "Sample Projects | Brisks Estimation", description: "Browse our estimating portfolio and download samples." },
+};
 
 type SampleProject = {
   id: string;

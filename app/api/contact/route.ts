@@ -68,7 +68,7 @@ export async function POST(request: NextRequest) {
     // Send email via Resend
     const emailResponse = await getResend().emails.send({
       from: `${validatedData.name} <onboarding@resend.dev>`,
-      to: "info.brisksestimation@gmail.com",
+      to: "info@brisksestimation.com",
       replyTo: validatedData.email,
       subject: `${validatedData.name} - ${validatedData.subject}`,
       html: `

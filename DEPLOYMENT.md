@@ -52,7 +52,7 @@ In Netlify:
 ## Custom Domain
 
 1. Netlify dashboard -> **Domain management**.
-2. Add `brisksestimating.com`.
+2. Add `brisksestimation.com`.
 3. Update DNS records at your domain provider as instructed by Netlify.
 4. Enable HTTPS (Netlify provisions SSL automatically).
 
@@ -63,7 +63,7 @@ In Netlify:
    - `/services`
    - `/projects`
    - `/contact`
-2. Submit contact form and verify email arrives at `info.brisksestimation@gmail.com`.
+2. Submit contact form and verify email arrives at `info@brisksestimation.com`.
 3. Confirm rate limiting and validation still work.
 4. Run Lighthouse on production.
 

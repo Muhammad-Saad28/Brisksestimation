@@ -1,0 +1,13 @@
+{
+  "name": "Brisks Estimation",
+  "short_name": "BrisksEst",
+  "description": "Professional construction estimating services for contractors nationwide.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#00263f",
+  "theme_color": "#00263f",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" },
+    { "src": "/logo.png", "sizes": "240x70", "type": "image/png", "purpose": "any" }
+  ]
+}

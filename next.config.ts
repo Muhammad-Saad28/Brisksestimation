@@ -20,7 +20,30 @@ const nextConfig: NextConfig = {
       },
     ],
   },
-  /* config options here */
+  async headers() {
+    return [
+      {
+        source: "/:all*(svg|jpg|jpeg|png|webp|avif|woff2|css|js)",
+        locale: false,
+        headers: [
+          { key: "Cache-Control", value: "public, max-age=31536000, immutable" },
+        ],
+      },
+      {
+        source: "/(.*)",
+        headers: [
+          { key: "X-Content-Type-Options", value: "nosniff" },
+          { key: "X-Frame-Options", value: "SAMEORIGIN" },
+          { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+        ],
+      },
+    ];
+  },
+  async redirects() {
+    return [
+      { source: "/estimate", destination: "/get-estimate", permanent: true },
+    ];
+  },
 };
 
 export default nextConfig;
